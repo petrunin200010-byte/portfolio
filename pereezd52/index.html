@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Переезд52 — газели с грузчиками в Нижнем Новгороде</title>
+<meta name="description" content="Квартирные и офисные переезды по Нижнему Новгороду и области. Газель с бригадой грузчиков за 60 минут, цена фиксируется до начала работ.">
+<meta name="theme-color" content="#141518">
+<meta property="og:title" content="Переезд52 — переезд без стресса за 1 день">
+<meta property="og:description" content="Газели с грузчиками по Нижнему Новгороду. Подача за 60 минут, без доплат на месте.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC42E'/%3E%3Ctext x='32' y='43' font-family='Arial Black,sans-serif' font-size='28' font-weight='900' text-anchor='middle' fill='%23141518'%3E52%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Иконки Lucide (линейные), подключены спрайтом -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="m7.5 4.27 9 5.15"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.53 2.3a.53.53 0 0 1 .94 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.76a.53.53 0 0 1 .3.9l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.02a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.9l5.16-.76a2.12 2.12 0 0 0 1.6-1.16z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header id="top">
+  <a class="logo" href="#top" aria-label="Переезд52 — наверх"><b>52</b>Переезд52</a>
+  <nav aria-label="Основное меню"><a href="#services">Услуги</a><a href="#tariffs">Тарифы</a><a href="#how">Как работаем</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+  <div class="hr">
+    <a class="phone" href="tel:+78310000000">+7 (831) 000-00-00<small><i></i>диспетчер на связи</small></a>
+    <a class="btn btn-y hbtn" href="#calc">Заказать газель</a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav">
+      <svg class="ic-open" width="22" height="22"><use href="#i-menu"/></svg>
+      <svg class="ic-close" width="22" height="22"><use href="#i-x"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="Мобильное меню">
+    <a href="#services"><span class="mono">01</span>Услуги</a>
+    <a href="#tariffs"><span class="mono">02</span>Тарифы</a>
+    <a href="#how"><span class="mono">03</span>Как работаем</a>
+    <a href="#why"><span class="mono">04</span>Почему мы</a>
+    <a href="#reviews"><span class="mono">05</span>Отзывы</a>
+    <a href="#faq"><span class="mono">06</span>Вопросы</a>
+    <a href="#contacts"><span class="mono">07</span>Контакты</a>
+  </nav>
+  <div class="mnav-foot">
+    <a class="mnav-phone" href="tel:+78310000000"><svg width="20" height="20"><use href="#i-phone"/></svg>+7 (831) 000-00-00</a>
+    <a class="btn btn-y" href="#calc">Заказать газель</a>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="hero grain">
+  <div class="big52" aria-hidden="true">52</div>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="tag"><span class="mono">НН · 52 RUS</span>Нижний Новгород и вся область</div>
+      <h1>Переезд<br><span class="hl">без стресса</span><br><span class="out">за 1 день</span></h1>
+      <p class="lead">Газели с бригадой грузчиков. Называем цену до начала работ — и она не меняется, даже если встали в пробке на Окском мосту.</p>
+      <div class="facts">
+        <div><b>60 мин</b><span>подача машины</span></div>
+        <div><b>4 812</b><span>переездов с 2019</span></div>
+        <div><b>0 ₽</b><span>доплат на месте</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-y" href="#calc">Рассчитать переезд →</a>
+        <a class="link" href="#services">Что мы перевозим</a>
+      </div>
+    </div>
+
+    <form class="bill" id="calc" novalidate>
+      <div class="top">
+        <div><h2 class="h3">Путевой лист</h2><div class="no mono">№ 52-0471 · расчёт за 10 секунд</div></div>
+        <div class="stamp" aria-hidden="true">ЦЕНА<br>ФИКС</div>
+      </div>
+      <div class="route">
+        <div class="pt a"><i aria-hidden="true">А</i><input class="in" id="from" name="from" aria-label="Откуда" placeholder="Откуда: ул. Рождественская, 19" autocomplete="street-address"><span class="err" id="from-err"></span></div>
+        <div class="pt b"><i aria-hidden="true">Б</i><input class="in" id="to" name="to" aria-label="Куда" placeholder="Куда: Автозаводский район"><span class="err" id="to-err"></span></div>
+      </div>
+      <div class="opts">
+        <div><label id="car-l">Машина</label><div class="seg" id="car" role="group" aria-labelledby="car-l"><button type="button" class="on" data-v="1200" aria-pressed="true">3 м</button><button type="button" data-v="1500" aria-pressed="false">4,2 м</button></div></div>
+        <div><label id="men-l">Грузчики</label><div class="step" role="group" aria-labelledby="men-l"><button type="button" data-t="men" data-d="-1" aria-label="Меньше грузчиков">−</button><b id="men" aria-live="polite">2</b><button type="button" data-t="men" data-d="1" aria-label="Больше грузчиков">+</button></div></div>
+        <div><label id="hrs-l">Часы</label><div class="step" role="group" aria-labelledby="hrs-l"><button type="button" data-t="hrs" data-d="-1" aria-label="Меньше часов">−</button><b id="hrs" aria-live="polite">3</b><button type="button" data-t="hrs" data-d="1" aria-label="Больше часов">+</button></div></div>
+      </div>
+      <div class="total"><span>Итого примерно</span><b id="sum" aria-live="polite">7 200 ₽</b></div>
+      <button class="btn btn-y" type="submit">Закрепить цену и вызвать газель</button>
+      <small id="bill-note" aria-live="polite">Перезвоним за 5 минут · без предоплаты</small>
+    </form>
+  </div>
+</section>
+
+<div class="hazard"></div>
+<div class="ticker" aria-hidden="true"><div>
+  <span>Подача за 60 минут</span><em>✦</em><span>Без доплат на месте</span><em>✦</em><span>Договор и страховка</span><em>✦</em><span>Своя упаковка</span><em>✦</em><span>7 дней в неделю</span><em>✦</em>
+  <span>Подача за 60 минут</span><em>✦</em><span>Без доплат на месте</span><em>✦</em><span>Договор и страховка</span><em>✦</em><span>Своя упаковка</span><em>✦</em><span>7 дней в неделю</span><em>✦</em>
+</div></div>
+
+<!-- 01 УСЛУГИ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>01</b>УСЛУГИ</div><h2>Перевезём всё,<br>кроме <em>проблем</em></h2></div>
+      <p>От одного дивана с Авито до офиса на 40 сотрудников. Выберите задачу — остальное возьмём на себя.</p>
+    </div>
+    <div class="bento">
+      <a class="tile t-main rv" href="#calc">
+        <svg class="box" viewBox="0 0 160 150" fill="none" aria-hidden="true"><path d="M80 10 150 40v70l-70 30-70-30V40z" fill="#C9A27A"/><path d="M80 10 150 40 80 70 10 40z" fill="#DDBB92"/><path d="M80 70v70" stroke="#A8845C" stroke-width="2"/><path d="M45 25l70 30" stroke="#FFC42E" stroke-width="10" opacity=".9"/><text x="104" y="104" font-family="monospace" font-size="12" font-weight="700" fill="#5A4428" transform="rotate(-23 112 100)">КУХНЯ</text></svg>
+        <div><span class="badge">ХИТ · 62% ЗАКАЗОВ</span><h3 class="h4">Квартирный<br>переезд под ключ</h3><p>Упакуем каждую тарелку, разберём шкафы, перевезём и соберём на новом месте. Вы просто получаете ключи.</p></div>
+        <div class="price"><b>от 4 900 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile t-yellow rv" href="#calc">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/></svg></div><h3 class="h4">Доставка мебели</h3></div>
+        <div class="price"><b>от 1 900 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile rv" href="#calc">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01"/></svg></div><h3 class="h4">Офисный переезд</h3></div>
+        <div class="price"><b>от 9 900 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile t-kraft t-tape rv" href="#calc">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3 class="h4">Дачный переезд</h3></div>
+        <div class="price"><b>от 5 900 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile rv" href="#calc">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3 class="h4">Грузчики<br>без машины</h3></div>
+        <div class="price"><b>600 ₽/час</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile t-wide t-cream rv" href="#calc">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div><div><h3 class="h4">Вывоз мусора и старой мебели</h3><p>Освободим квартиру после ремонта — сами вынесем и утилизируем.</p></div></div>
+        <div class="price"><b>от 2 900 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+      <a class="tile t-wide t-pack rv" href="#tariffs">
+        <div class="row-in"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-package"/></svg></div><div><h3 class="h4">Упаковочные материалы</h3><p>Коробки, стрейч-плёнка и скотч приедут вместе с газелью. Лишнее заберём обратно.</p></div></div>
+        <div class="price"><b>коробки от 100 ₽</b><span class="arr" aria-hidden="true">→</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ТАРИФЫ И АВТОПАРК -->
+<section class="sec dark grain" id="tariffs">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>02</b>ТАРИФЫ И АВТОПАРК</div><h2>Газели с паспортом,<br>цена — <em>за час</em></h2></div>
+      <p>Машина с водителем, ремни и тележка уже в цене. Время считаем с момента подачи, а не с выезда из гаража.</p>
+    </div>
+
+    <div class="fleet">
+      <article class="pass rv">
+        <div class="pass-top mono"><span>ТЕХПАСПОРТ ТС</span><span>№ 52-ГЗ-301</span></div>
+        <div class="pass-photo">
+          <img src="img/gazel-3m.jpg" alt="Белая Газель Next с тентованным кузовом 3 метра" width="900" height="900" loading="lazy">
+          <span class="plate" aria-label="Номерной знак А 052 ВТ 52"><b>А 052 ВТ</b><i><b>52</b><small>RUS</small></i></span>
+        </div>
+        <div class="pass-body">
+          <h3>Газель стандарт</h3>
+          <dl class="spec">
+            <div><dt>Кузов</dt><dd>3 м</dd></div>
+            <div><dt>Грузоподъёмность</dt><dd>до 1,5 т</dd></div>
+            <div><dt>Объём</dt><dd>9 м³</dd></div>
+            <div><dt>Подходит</dt><dd>студия, 1-комн.</dd></div>
+          </dl>
+          <div class="pass-price"><b class="mono">1 200 ₽<small>/час</small></b><button class="btn btn-line" type="button" data-car="1200" data-men="0">Посчитать</button></div>
+        </div>
+      </article>
+
+      <article class="pass hot rv">
+        <div class="pass-top mono"><span>ТЕХПАСПОРТ ТС</span><span>№ 52-ГЗ-302</span></div>
+        <div class="pass-photo">
+          <img src="img/gazel-team.jpg" alt="Двое грузчиков в чёрной форме с коробками у открытой газели" width="900" height="900" loading="lazy">
+          <span class="stamp-hot">ПОПУЛЯРНОЕ</span>
+          <span class="plate" aria-label="Номерной знак Е 152 КМ 52"><b>Е 152 КМ</b><i><b>52</b><small>RUS</small></i></span>
+        </div>
+        <div class="pass-body">
+          <h3>Газель + 2 грузчика</h3>
+          <dl class="spec">
+            <div><dt>Машина</dt><dd>Газель 3 м</dd></div>
+            <div><dt>Бригада</dt><dd>2 грузчика</dd></div>
+            <div><dt>С собой</dt><dd>ремни, тележка</dd></div>
+            <div><dt>Подходит</dt><dd>переезд под ключ</dd></div>
+          </dl>
+          <div class="pass-price"><b class="mono">2 400 ₽<small>/час</small></b><button class="btn btn-y" type="button" data-car="1200" data-men="2">Посчитать</button></div>
+        </div>
+      </article>
+
+      <article class="pass rv">
+        <div class="pass-top mono"><span>ТЕХПАСПОРТ ТС</span><span>№ 52-ГЗ-303</span></div>
+        <div class="pass-photo">
+          <img src="img/gazel-4m.jpg" alt="Белая Газель Next с удлинённым кузовом 4,2 метра" width="900" height="900" loading="lazy">
+          <span class="plate" aria-label="Номерной знак Н 252 РС 52"><b>Н 252 РС</b><i><b>52</b><small>RUS</small></i></span>
+        </div>
+        <div class="pass-body">
+          <h3>Газель длинная</h3>
+          <dl class="spec">
+            <div><dt>Кузов</dt><dd>4,2 м</dd></div>
+            <div><dt>Грузоподъёмность</dt><dd>до 2 т</dd></div>
+            <div><dt>Объём</dt><dd>16 м³</dd></div>
+            <div><dt>Подходит</dt><dd>2–3-комн., офис</dd></div>
+          </dl>
+          <div class="pass-price"><b class="mono">1 500 ₽<small>/час</small></b><button class="btn btn-line" type="button" data-car="1500" data-men="0">Посчитать</button></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="receipt mono rv">
+      <span>Минимальный заказ — 2 часа</span><i aria-hidden="true">·</i><span>Грузчик — 600 ₽/час</span><i aria-hidden="true">·</i><span>Коробки от 100 ₽</span><i aria-hidden="true">·</i><span>Стрейч-плёнка 650 ₽</span>
+    </div>
+  </div>
+</section>
+
+<!-- 03 КАК МЫ РАБОТАЕМ -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>03</b>КАК МЫ РАБОТАЕМ</div><h2>Четыре остановки<br>до <em>новоселья</em></h2></div>
+      <p>Маршрут обычного переезда двушки: от звонка утром до ключей от новой квартиры к обеду.</p>
+    </div>
+
+    <div class="route-card rv" id="route">
+      <div class="rc-head mono"><span>МАРШРУТНЫЙ ЛИСТ · ПЕРЕЕЗД ДВУХКОМНАТНОЙ КВАРТИРЫ</span><span>А → Б · 4 ОСТАНОВКИ</span></div>
+      <ol class="stops">
+        <li class="track" aria-hidden="true"><span class="track-fill"></span><span class="truck"><svg width="20" height="20"><use href="#i-truck"/></svg></span></li>
+        <li class="stop"><i>А</i><time class="mono">10:00 · ЗАЯВКА</time><h3>Заявка</h3><p>Позвоните или оставьте заявку на сайте. Диспетчер уточнит адреса, этаж и есть ли лифт.</p></li>
+        <li class="stop"><i>2</i><time class="mono">10:05 · РАСЧЁТ</time><h3>Расчёт</h3><p>Называем итоговую цену и вписываем её в путевой лист. По ходу работ она не меняется.</p></li>
+        <li class="stop"><i>3</i><time class="mono">11:00 · ПЕРЕЕЗД</time><h3>Переезд</h3><p>Газель у подъезда через 60 минут. Бригада упакует, вынесет, перевезёт и занесёт вещи.</p></li>
+        <li class="stop"><i>Б</i><time class="mono">14:30 · ОПЛАТА</time><h3>Оплата</h3><p>Наличными, картой или переводом — после работы, когда вы проверили каждую коробку.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 04 ПОЧЕМУ МЫ -->
+<section class="sec dark grain" id="why">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>04</b>ПОЧЕМУ МЫ</div><h2>Отвечаем<br>за каждую <em>коробку</em></h2></div>
+      <p>Это не обещания на словах. Всё, что ниже, записано в договоре, который бригадир подписывает до погрузки.</p>
+    </div>
+
+    <div class="why">
+      <div class="why-photo rv">
+        <div class="ph"><img src="img/team.jpg" alt="Бригада из трёх грузчиков упаковывает диван в стрейч-плёнку" width="1200" height="800" loading="lazy"></div>
+      </div>
+
+      <div class="talon rv">
+        <div class="t-head">
+          <div><h3>Гарантийный талон</h3><div class="no mono">№ 52-0471 · действует на весь переезд</div></div>
+          <div class="mono t-copy">КОПИЯ<br>КЛИЕНТА</div>
+        </div>
+        <ul class="t-list">
+          <li><span class="ico"><svg width="22" height="22"><use href="#i-file"/></svg></span><div><h4>Работаем по договору</h4><p>Подписываем договор до начала работ и несём материальную ответственность за каждую вещь.</p></div></li>
+          <li><span class="ico"><svg width="22" height="22"><use href="#i-clock"/></svg></span><div><h4>Пробки не влияют на цену</h4><p>Сумма в путевом листе фиксирована. Стоим в пробке за свой счёт, а не за ваш.</p></div></li>
+          <li><span class="ico"><svg width="22" height="22"><use href="#i-package"/></svg></span><div><h4>Своя упаковка</h4><p>Привезём коробки, плёнку и скотч. Лишнее после переезда заберём бесплатно.</p></div></li>
+          <li><span class="ico"><svg width="22" height="22"><use href="#i-wrench"/></svg></span><div><h4>Разберём и соберём мебель</h4><p>Шкафы, кровати, кухни — своим инструментом. Крепёж кладём в подписанные пакеты.</p></div></li>
+        </ul>
+        <div class="t-foot">
+          <div class="sign"><span class="mono">ПОДПИСЬ БРИГАДИРА</span><i></i></div>
+          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="seal-c" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"/>
+            <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <text font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="currentColor" letter-spacing="1"><textPath href="#seal-c" textLength="276">ПЕРЕЕЗД52 · НИЖНИЙ НОВГОРОД · ГАРАНТИЯ ·</textPath></text>
+            <text x="60" y="66" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="24" font-weight="900" fill="currentColor">52</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ОТЗЫВЫ -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>05</b>ОТЗЫВЫ</div><h2>Что пишут<br>после <em>переезда</em></h2></div>
+      <div class="rating">
+        <b>4.9</b>
+        <div><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="mono">НА ЯНДЕКС КАРТАХ</span></div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <article class="note rv" style="--r:-2deg;--tr:-4deg">
+        <div class="n-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">14.11.2026</time></div>
+        <p>Переезжали из двушки на Ковалихинской в Верхние Печёры. Ребята приехали на 15 минут раньше, всё упаковали сами, шкаф-купе собрали к вечеру. Цену назвали по телефону — ровно столько и заплатили.</p>
+        <div class="n-foot"><b>Анна К.</b><span class="mono">Нижегородский район · квартирный переезд</span></div>
+      </article>
+      <article class="note n-yellow rv" style="--r:1.6deg;--tr:3deg">
+        <div class="n-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">02.11.2026</time></div>
+        <p>Купил диван на Авито в Сормове, нужно было довезти до Автозавода. Газель подали через 40 минут, диван обернули плёнкой и подняли на пятый этаж без лифта. Ни одной царапины.</p>
+        <div class="n-foot"><b>Дмитрий С.</b><span class="mono">Автозаводский район · доставка мебели</span></div>
+      </article>
+      <article class="note n-kraft rv" style="--r:-1deg;--tr:-2deg">
+        <div class="n-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">19.10.2026</time></div>
+        <p>Перевозили офис на 12 рабочих мест в выходные. Технику сложили в подписанные коробки, к понедельнику всё стояло по местам. Договор и закрывающие документы — без лишних вопросов.</p>
+        <div class="n-foot"><b>Ольга М.</b><span class="mono">Советский район · офисный переезд</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ВОПРОСЫ И ОТВЕТЫ -->
+<section class="sec dark grain" id="faq">
+  <div class="wrap">
+    <div class="shead rv">
+      <div><div class="num"><b>06</b>ВОПРОСЫ И ОТВЕТЫ</div><h2>Отвечаем<br>ещё до <em>звонка</em></h2></div>
+      <p>Шесть вопросов, которые диспетчер слышит чаще всего. Не нашли свой — позвоните.</p>
+    </div>
+
+    <div class="faq rv">
+      <div class="qa open">
+        <h3><button class="q" type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n mono">01</span><span>Что входит в стоимость?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a1" role="region" aria-labelledby="q1"><div><p>Машина с водителем, погрузка и выгрузка, ремни и тележка. Упаковка оплачивается отдельно: коробки от 100 ₽, стрейч-плёнка 650 ₽ за рулон. Минимальный заказ — 2 часа.</p></div></div>
+      </div>
+      <div class="qa">
+        <h3><button class="q" type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n mono">02</span><span>Можно ли оплатить картой?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a2" role="region" aria-labelledby="q2"><div><p>Да. Принимаем наличные, карты и переводы по СБП. Платите после работы, когда проверили вещи. Компаниям выставляем счёт и отдаём закрывающие документы.</p></div></div>
+      </div>
+      <div class="qa">
+        <h3><button class="q" type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n mono">03</span><span>Что будет, если вещи повредят?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a3" role="region" aria-labelledby="q3"><div><p>Мы работаем по договору и несём материальную ответственность. Повреждение фиксируем в акте прямо на месте и возмещаем стоимость ремонта или самой вещи.</p></div></div>
+      </div>
+      <div class="qa">
+        <h3><button class="q" type="button" aria-expanded="false" aria-controls="a4" id="q4"><span class="n mono">04</span><span>Работаете ночью и в выходные?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a4" role="region" aria-labelledby="q4"><div><p>Диспетчер на связи семь дней в неделю с 8:00 до 22:00, выходные — обычные рабочие дни. Ночной переезд согласуем заранее, цену называем сразу при расчёте.</p></div></div>
+      </div>
+      <div class="qa">
+        <h3><button class="q" type="button" aria-expanded="false" aria-controls="a5" id="q5"><span class="n mono">05</span><span>Перевозите пианино и сейфы?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a5" role="region" aria-labelledby="q5"><div><p>Да. Для тяжёлых и хрупких грузов выезжает бригада из четырёх человек с такелажными ремнями и тележками. Пришлите фото и этаж — назовём цену до выезда.</p></div></div>
+      </div>
+      <div class="qa">
+        <h3><button class="q" type="button" aria-expanded="false" aria-controls="a6" id="q6"><span class="n mono">06</span><span>Как быстро вы приедете?</span><span class="pl" aria-hidden="true"><svg width="20" height="20"><use href="#i-plus"/></svg></span></button></h3>
+        <div class="a" id="a6" role="region" aria-labelledby="q6"><div><p>По Нижнему Новгороду подаём газель за 60 минут после звонка. По области — в тот же день или к удобному вам времени.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРИЗЫВ -->
+<div class="hazard"></div>
+<section class="callout" aria-labelledby="callout-h">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="callout-h">Нужна газель<br>прямо сегодня? <span class="mark">Подадим за 60&nbsp;минут</span></h2>
+      <p>В любой район Нижнего Новгорода. Диспетчер на связи с 8:00 до 22:00 без выходных.</p>
+    </div>
+    <div class="call rv">
+      <a class="btn btn-dark" href="tel:+78310000000"><span class="ph-ic"><svg width="24" height="24"><use href="#i-phone"/></svg></span><span>+7 (831) 000-00-00<small class="mono">ЗВОНОК ДИСПЕТЧЕРУ</small></span></a>
+      <a class="call-link" href="#calc">или посчитать переезд в путевом листе</a>
+    </div>
+  </div>
+</section>
+<div class="hazard"></div>
+
+</main>
+
+<!-- ПОДВАЛ -->
+<footer id="contacts">
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a class="logo" href="#top"><b>52</b>Переезд52</a>
+        <p>Газели с грузчиками по Нижнему Новгороду и области. Квартиры, офисы, дачи и отдельные вещи.</p>
+      </div>
+      <div>
+        <h3 class="f-h mono">АДРЕС</h3>
+        <p class="f-row"><svg width="18" height="18"><use href="#i-pin"/></svg>Нижний Новгород (вымышленный адрес)</p>
+      </div>
+      <div>
+        <h3 class="f-h mono">ЧАСЫ РАБОТЫ</h3>
+        <p class="f-row"><svg width="18" height="18"><use href="#i-clock"/></svg>8:00–22:00, без выходных</p>
+        <p class="f-row"><svg width="18" height="18"><use href="#i-phone"/></svg><a href="tel:+78310000000">+7 (831) 000-00-00</a></p>
+      </div>
+      <div>
+        <h3 class="f-h mono">МЕССЕНДЖЕРЫ</h3>
+        <ul class="f-soc">
+          <li><a href="#contacts"><svg width="18" height="18"><use href="#i-send"/></svg>Telegram</a></li>
+          <li><a href="#contacts"><svg width="18" height="18"><use href="#i-chat"/></svg>WhatsApp</a></li>
+          <li><a href="#contacts"><svg width="18" height="18"><use href="#i-users"/></svg>ВКонтакте</a></li>
+        </ul>
+      </div>
+    </div>
+    <svg class="f-word" viewBox="0 0 1000 132" aria-hidden="true"><text x="0" y="124" textLength="1000" lengthAdjust="spacingAndGlyphs">ПЕРЕЕЗД52</text></svg>
+    <div class="f-bot">
+      <span>© 2026 Переезд52. Учебный проект для портфолио.</span>
+      <a href="#top" class="f-up">Наверх <svg width="16" height="16"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
