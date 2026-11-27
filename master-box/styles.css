@@ -394,6 +394,10 @@ footer{background:var(--g0);border-top:1px solid var(--line);padding:48px 0 30px
 @media (max-width:420px){
   .hbtn{display:none}
 }
+/* статичный режим для импорта в Figma */
+.static *,.static *:before,.static *:after{animation:none!important;transition:none!important}
+.static .rv{opacity:1!important;translate:none!important}
+.static .steps:before{width:100%}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition-duration:.01ms!important}

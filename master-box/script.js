@@ -3,7 +3,10 @@
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // ?figma — статичный режим для импорта в Figma (html.to.design): всё видно сразу, без анимаций
+  const isStatic = /[?&](figma|static)\b/.test(location.search) || navigator.webdriver === true;
+  if (isStatic) document.documentElement.classList.add('static');
+  const reduce = isStatic || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Онлайн-смета (как в наброске) ---------- */
   const brand = $('#brand'), sum = $('#sum'), meta = $('#meta'), needle = $('#needle'), note = $('#est-note');
