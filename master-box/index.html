@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мастер Бокс — автосервис в Нижнем Новгороде</title>
+<meta name="description" content="Автосервис «Мастер Бокс»: диагностика, ТО, ремонт подвески, антикор и шиномонтаж. Онлайн-смета, цена в смете — цена в чеке, гарантия 1 год.">
+<meta name="theme-color" content="#0E0F11">
+<meta property="og:title" content="Мастер Бокс — ремонт без сюрпризов">
+<meta property="og:description" content="Цена в смете — цена в чеке. Диагностика за 30 минут, гарантия 1 год.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M0 0h24v17l-7 7H0z' fill='%23E3262F'/%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3-3a6 6 0 0 1-7.9 7.9l-5.4 5.4a2 2 0 0 1-3-3l5.4-5.4a6 6 0 0 1 7.9-7.9z' fill='none' stroke='%23fff' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Иконки Lucide -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.22 3.48a.5.5 0 0 0 .78-.42V7.87a.5.5 0 0 0-.75-.43L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.53 2.3a.53.53 0 0 1 .94 0l2.31 4.68a2.12 2.12 0 0 0 1.6 1.16l5.16.76a.53.53 0 0 1 .3.9l-3.74 3.64a2.12 2.12 0 0 0-.61 1.88l.88 5.14a.53.53 0 0 1-.77.56l-4.62-2.43a2.12 2.12 0 0 0-1.97 0L6.4 21.02a.53.53 0 0 1-.77-.56l.88-5.14a2.12 2.12 0 0 0-.61-1.88L2.16 9.8a.53.53 0 0 1 .3-.9l5.16-.76a2.12 2.12 0 0 0 1.6-1.16z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-lr" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5"/><path d="m15 7 5 5-5 5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header id="top"><div class="wrap hdr">
+  <a class="logo" href="#top" aria-label="Мастер Бокс — наверх"><span class="m"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span><span><b>Мастер Бокс</b><small>АВТОСЕРВИС · НН</small></span></a>
+  <nav aria-label="Основное меню"><a href="#services">Услуги</a><a href="#ba">Антикор</a><a href="#prices">Цены</a><a href="#masters">Мастера</a><a href="#contacts">Контакты</a></nav>
+  <div class="hr">
+    <a class="ph" href="tel:+78310000000"><b>+7 (831) 000-00-00</b><small><span class="live"></span>Свободен бокс сегодня в 14:00</small></a>
+    <a class="btn btn-r hbtn" href="#est">Записаться</a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><svg class="ic-open" width="22" height="22"><use href="#i-menu"/></svg><svg class="ic-close" width="22" height="22"><use href="#i-x"/></svg></button>
+  </div>
+</div></header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="Мобильное меню"><a href="#services"><span class="mono">01</span>Услуги</a><a href="#ba"><span class="mono">02</span>Антикор</a><a href="#about"><span class="mono">03</span>О сервисе</a><a href="#prices"><span class="mono">04</span>Цены</a><a href="#masters"><span class="mono">05</span>Мастера</a><a href="#contacts"><span class="mono">08</span>Контакты</a></nav>
+  <a class="mnav-ph" href="tel:+78310000000"><svg width="20" height="20"><use href="#i-phone"/></svg>+7 (831) 000-00-00</a>
+  <a class="btn btn-r" href="#est">Записаться в бокс</a>
+</div>
+
+<main id="main">
+
+<section class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="kicker"><i></i>АВТОСЕРВИС · НИЖНИЙ НОВГОРОД · С 2011 ГОДА</div>
+      <h1>Ремонт<br><span class="r">без сюрпризов</span><span class="sub">Цена в смете — цена в чеке</span></h1>
+      <p class="lead">Диагностика, ремонт, антикор и шиномонтаж в одном боксе. Согласуем каждую работу заранее, покажем старые детали и дадим гарантию год.</p>
+      <div class="cta"><a class="btn btn-r" href="#est">Рассчитать смету →</a><a class="btn btn-g" href="#services">Все услуги</a></div>
+      <div class="badges">
+        <div class="bd"><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E3262F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><b>Гарантия 1 год</b><span>на работы и запчасти</span></div></div>
+        <div class="bd"><span class="i"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E3262F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Видео из бокса</b><span>смотрите ремонт онлайн</span></div></div>
+      </div>
+    </div>
+
+    <form class="est" id="est" novalidate>
+      <div class="t"><div><h2 class="h3">Онлайн-смета</h2><div class="no">Заказ-наряд № МБ-2611</div></div><span class="slot"><span class="live"></span>Бокс 3 свободен</span></div>
+      <label class="lab" for="brand">Марка автомобиля</label>
+      <select id="brand"><option value="1">Lada</option><option value="1.1">Kia / Hyundai</option><option value="1.15" selected>Toyota</option><option value="1.2">Volkswagen / Skoda</option><option value="1.15">Haval / Chery / Geely</option><option value="1.45">BMW / Mercedes / Audi</option></select>
+      <span class="lab" id="svc-l">Что нужно сделать</span>
+      <div class="svc" id="svc" role="group" aria-labelledby="svc-l">
+        <button type="button" class="on" data-p="1500" data-t="30 мин" aria-pressed="true">Диагностика</button>
+        <button type="button" data-p="2900" data-t="40 мин" aria-pressed="false">Замена масла</button>
+        <button type="button" data-p="13500" data-t="1 день" aria-pressed="false">Антикор днища</button>
+        <button type="button" data-p="2400" data-t="40 мин" aria-pressed="false">Шиномонтаж</button>
+      </div>
+      <div class="gauge">
+        <svg width="120" height="78" viewBox="0 0 120 78" aria-hidden="true">
+          <path d="M12 66a48 48 0 0 1 96 0" stroke="#2A2E33" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M12 66a48 48 0 0 1 96 0" stroke="url(#gr)" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="0"/>
+          <defs><linearGradient id="gr"><stop offset="0" stop-color="#3A3F46"/><stop offset=".6" stop-color="#E3262F"/><stop offset="1" stop-color="#FF4A4F"/></linearGradient></defs>
+          <g id="needle"><line x1="60" y1="66" x2="60" y2="24" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+          <circle cx="60" cy="66" r="7" fill="#E3262F"/>
+        </svg>
+        <div><div class="sum" id="sum" aria-live="polite">1 700 ₽</div><div class="meta" id="meta">≈ 30 мин · цена фиксируется в смете</div></div>
+      </div>
+      <button class="btn btn-r" type="submit">Закрепить цену и записаться</button>
+      <small id="est-note" aria-live="polite">Перезвоним за 10 минут · смета ни к чему не обязывает</small>
+    </form>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap in">
+  <div class="gi rv"><div class="ring" style="--p:75"></div><div><b>15 лет</b><span>чиним машины в НН</span></div></div>
+  <div class="gi rv"><div class="ring" style="--p:60"></div><div><b>9 боксов</b><span>без очередей и ожидания</span></div></div>
+  <div class="gi rv"><div class="ring" style="--p:90"></div><div><b>30 мин</b><span>компьютерная диагностика</span></div></div>
+  <div class="gi rv"><div class="ring" style="--p:100"></div><div><b>4.9 <svg class="st" width="22" height="22"><use href="#i-star"/></svg></b><span>на Яндекс Картах</span></div></div>
+</div></div>
+
+<!-- 01 УСЛУГИ -->
+<section class="sec" id="services"><div class="wrap">
+  <div class="sh rv"><div><div class="n">01 / УСЛУГИ</div><h2>Что делаем<br>в боксе</h2></div><p>Обслуживаем все марки — от Lada до Mercedes. Оригинальные запчасти или проверенные аналоги на выбор.</p></div>
+  <div class="grid rv">
+    <a class="card feat" href="#est"><span class="tag">Хит сезона</span><span class="num">01</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><h3 class="h4">Антикор днища</h3><p>Защита от ржавчины и реагентов на 4 года. Мойка, сушка, обработка скрытых полостей.</p><div class="pr">от 13 500 ₽<span>→</span></div></a>
+    <a class="card" href="#est"><span class="num">02</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 12l3-3 3 2 4-4 2 2"/></svg></span><h3 class="h4">Диагностика</h3><p>Компьютерная проверка всех систем за 30 минут. Распечатка ошибок и план ремонта.</p><div class="pr">от 1 500 ₽<span>→</span></div></a>
+    <a class="card" href="#est"><span class="num">03</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></span><h3 class="h4">ТО и масло</h3><p>Замена масла, фильтров и жидкостей по регламенту. Отметка в сервисной книжке.</p><div class="pr">от 2 900 ₽<span>→</span></div></a>
+    <a class="card" href="#est"><span class="num">04</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><h3 class="h4">Подвеска и тормоза</h3><p>Стуки, скрипы, увод в сторону. Замена колодок, дисков, амортизаторов, сайлентблоков.</p><div class="pr">от 1 800 ₽<span>→</span></div></a>
+    <a class="card" href="#est"><span class="num">05</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg></span><h3 class="h4">Шиномонтаж</h3><p>Сезонная переобувка, балансировка, ремонт проколов и хранение шин.</p><div class="pr">от 2 400 ₽<span>→</span></div></a>
+    <a class="card" href="#est"><span class="num">06</span><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><h3 class="h4">Автоэлектрика</h3><p>Поиск неисправностей проводки, стартер, генератор, установка сигнализаций.</p><div class="pr">от 1 200 ₽<span>→</span></div></a>
+  </div>
+</div></section>
+
+<!-- 02 АНТИКОР -->
+<section class="sec ba-sec" id="ba"><div class="wrap">
+  <div class="sh rv"><div><div class="n">02 / АНТИКОР</div><h2>До и после<br>обработки</h2></div><p>Потяните ползунок. Ржавчина останавливается, днище получает плотный защитный слой на 4 года.</p></div>
+  <div class="ba rv" id="ba-box">
+    <div class="side before"><img src="img/before.jpg" alt="Днище до обработки: пороги и арка в рыжей ржавчине" width="1600" height="900" onerror="this.remove()"><span class="lbl">До</span></div>
+    <div class="side after" id="after"><img src="img/after.jpg" alt="Днище после антикора: ровное чёрное защитное покрытие" width="1600" height="900" onerror="this.remove()"><span class="lbl">После</span></div>
+    <div class="hdl" id="hdl"><b role="slider" tabindex="0" aria-label="Сравнение до и после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg width="24" height="24"><use href="#i-lr"/></svg></b></div>
+  </div>
+  <div class="note"><span>Toyota RAV4, 2019 · комплексная обработка + цинк</span><span>Гарантия 4 года</span></div>
+</div></section>
+
+<!-- 03 О СЕРВИСЕ -->
+<section class="sec about-sec" id="about"><div class="wrap">
+  <div class="about">
+    <div class="ab-ph rv"><img src="img/master-work.jpg" alt="Механик под машиной на подъёмнике откручивает гайку подвески" width="1400" height="933" loading="lazy"><span class="ab-tag mono">БОКС № 3 · ХОДОВАЯ</span></div>
+    <div class="ab-txt rv">
+      <div class="n">03 / О СЕРВИСЕ</div>
+      <h2>Чиним так,<br>как <span class="r">себе</span></h2>
+      <p class="ab-lead">Мы начинали с одного бокса в гараже на Автозаводе. Сейчас у нас девять постов, но правило осталось прежним: никаких работ без вашего согласия.</p>
+      <ul class="prn">
+        <li><span class="pi"><svg width="22" height="22"><use href="#i-file"/></svg></span><div><h3>Смета до ремонта</h3><p>Называем цену после диагностики. Если всплывёт что-то ещё — сначала звоним вам.</p></div></li>
+        <li><span class="pi"><svg width="22" height="22"><use href="#i-package"/></svg></span><div><h3>Старые детали — вам</h3><p>Снятые запчасти отдаём в пакете, чтобы было видно, что их правда меняли.</p></div></li>
+        <li><span class="pi"><svg width="22" height="22"><use href="#i-video"/></svg></span><div><h3>Видео из бокса</h3><p>Присылаем ссылку на камеру над подъёмником — смотрите ремонт с телефона.</p></div></li>
+        <li><span class="pi"><svg width="22" height="22"><use href="#i-shield"/></svg></span><div><h3>Гарантия 1 год</h3><p>На работы и запчасти из нашего склада. На антикор — 4 года.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- 04 ЦЕНЫ -->
+<section class="sec prices-sec" id="prices"><div class="wrap">
+  <div class="sh rv"><div><div class="n">04 / ЦЕНЫ</div><h2>Прайс<br>без мелкого шрифта</h2></div><p>Цены для легковых автомобилей. Итог зависит от марки — коэффициент тот же, что в онлайн-смете.</p></div>
+  <div class="tabs rv" id="ptabs" role="tablist" aria-label="Разделы прайса">
+    <button class="tab on" type="button" role="tab" aria-selected="true" aria-controls="p-diag" id="t-diag">Диагностика</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-oil" id="t-oil" tabindex="-1">ТО и масло</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-tire" id="t-tire" tabindex="-1">Шиномонтаж</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-anti" id="t-anti" tabindex="-1">Антикор</button>
+  </div>
+  <div class="pbox rv">
+    <div class="pane on" id="p-diag" role="tabpanel" aria-labelledby="t-diag">
+      <div class="p-ph"><img src="img/diagnostic.jpg" alt="Диагност подключил ноутбук к автомобилю и читает ошибки" width="1000" height="1500" loading="lazy" style="object-position:50% 88%"></div>
+      <div class="p-list"><h3>Диагностика</h3><ul>
+        <li><span>Компьютерная диагностика всех систем</span><i></i><b>1 500 ₽</b></li>
+        <li><span>Диагностика подвески на подъёмнике</span><i></i><b>1 200 ₽</b></li>
+        <li><span>Проверка АКБ и генератора</span><i></i><b>800 ₽</b></li>
+        <li><span>Проверка авто перед покупкой</span><i></i><b>3 500 ₽</b></li>
+      </ul><a class="btn btn-r" href="#est">Записаться на диагностику</a></div>
+    </div>
+    <div class="pane" id="p-oil" role="tabpanel" aria-labelledby="t-oil" hidden>
+      <div class="p-ph"><img src="img/oil.jpg" alt="Механик заливает моторное масло через воронку" width="1400" height="933" loading="lazy" style="object-position:30% 60%"></div>
+      <div class="p-list"><h3>ТО и масло</h3><ul>
+        <li><span>Замена масла и масляного фильтра</span><i></i><b>от 2 900 ₽</b></li>
+        <li><span>Замена воздушного фильтра</span><i></i><b>600 ₽</b></li>
+        <li><span>Замена салонного фильтра</span><i></i><b>700 ₽</b></li>
+        <li><span>Замена тормозной жидкости</span><i></i><b>1 900 ₽</b></li>
+        <li><span>ТО по регламенту производителя</span><i></i><b>от 5 900 ₽</b></li>
+      </ul><a class="btn btn-r" href="#est">Записаться на ТО</a></div>
+    </div>
+    <div class="pane" id="p-tire" role="tabpanel" aria-labelledby="t-tire" hidden>
+      <div class="p-ph"><img src="img/tires.jpg" alt="Шиномонтажник в перчатках снимает колесо с подъёмника" width="1400" height="933" loading="lazy" style="object-position:40% 50%"></div>
+      <div class="p-list"><h3>Шиномонтаж</h3><ul>
+        <li><span>Сезонная переобувка R13–R16</span><i></i><b>от 2 400 ₽</b></li>
+        <li><span>Сезонная переобувка R17–R20</span><i></i><b>от 3 200 ₽</b></li>
+        <li><span>Балансировка одного колеса</span><i></i><b>400 ₽</b></li>
+        <li><span>Ремонт прокола</span><i></i><b>600 ₽</b></li>
+        <li><span>Хранение комплекта шин, сезон</span><i></i><b>3 500 ₽</b></li>
+      </ul><a class="btn btn-r" href="#est">Записаться на шиномонтаж</a></div>
+    </div>
+    <div class="pane" id="p-anti" role="tabpanel" aria-labelledby="t-anti" hidden>
+      <div class="p-ph"><img src="img/after.jpg" alt="Порог и арка после антикоррозийной обработки" width="1600" height="900" loading="lazy" style="object-position:60% 50%"></div>
+      <div class="p-list"><h3>Антикор</h3><ul>
+        <li><span>Антикор днища</span><i></i><b>от 13 500 ₽</b></li>
+        <li><span>Обработка скрытых полостей</span><i></i><b>от 6 500 ₽</b></li>
+        <li><span>Антикор колёсных арок</span><i></i><b>от 4 500 ₽</b></li>
+        <li><span>Комплекс: днище + полости + цинк</span><i></i><b>от 18 900 ₽</b></li>
+      </ul><a class="btn btn-r" href="#est">Записаться на антикор</a></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 05 МАСТЕРА -->
+<section class="sec masters-sec" id="masters"><div class="wrap">
+  <div class="sh rv"><div><div class="n">05 / МАСТЕРА</div><h2>Кто будет<br>чинить машину</h2></div><p>Те, кто подписывает заказ-наряд и отвечает за результат своей фамилией.</p></div>
+  <div class="masters">
+    <article class="ms rv">
+      <div class="ms-ph"><img src="img/master-1.jpg" alt="Сергей Николаевич Кузнецов, старший мастер" width="1000" height="667" loading="lazy"><span class="ms-exp mono">СТАЖ 22 ГОДА</span></div>
+      <div class="ms-b"><h3>Кузнецов<br>Сергей Николаевич</h3><p>Старший мастер. Принимает машины, составляет сметы, разбирается в сложных случаях.</p><ul class="chips"><li>Двигатель</li><li>Приёмка</li><li>Сметы</li></ul></div>
+    </article>
+    <article class="ms rv">
+      <div class="ms-ph"><img src="img/master-2.jpg" alt="Дмитрий Андреевич Смирнов, слесарь-ходовик" width="1000" height="667" loading="lazy"><span class="ms-exp mono">СТАЖ 11 ЛЕТ</span></div>
+      <div class="ms-b"><h3>Смирнов<br>Дмитрий Андреевич</h3><p>Слесарь-ходовик. Подвеска, тормоза, рулевое — находит стук с первого заезда на подъёмник.</p><ul class="chips"><li>Подвеска</li><li>Тормоза</li><li>Антикор</li></ul></div>
+    </article>
+    <article class="ms rv">
+      <div class="ms-ph"><img src="img/master-3.jpg" alt="Алексей Игоревич Попов, диагност-электрик" width="1000" height="667" loading="lazy"><span class="ms-exp mono">СТАЖ 6 ЛЕТ</span></div>
+      <div class="ms-b"><h3>Попов<br>Алексей Игоревич</h3><p>Диагност-электрик. Читает ошибки, ищет обрывы проводки и объясняет без терминов.</p><ul class="chips"><li>Диагностика</li><li>Электрика</li><li>Сигнализации</li></ul></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- 06 КАК МЫ РАБОТАЕМ -->
+<section class="sec steps-sec" id="steps"><div class="wrap">
+  <div class="sh rv"><div><div class="n">06 / КАК МЫ РАБОТАЕМ</div><h2>Пять шагов<br>заказ-наряда</h2></div><p>Каждый шаг фиксируется в заказ-наряде. Вы всегда знаете, что происходит с машиной.</p></div>
+  <ol class="steps" id="stepsList">
+    <li class="stp rv"><span class="s-n mono">01</span><h3>Запись</h3><p>Онлайн или по телефону. Бокс бронируем под ваше время.</p><time class="mono">≈ 2 мин</time></li>
+    <li class="stp rv"><span class="s-n mono">02</span><h3>Диагностика</h3><p>Проверяем машину и распечатываем ошибки и замечания.</p><time class="mono">≈ 30 мин</time></li>
+    <li class="stp rv"><span class="s-n mono">03</span><h3>Смета</h3><p>Согласуем каждую работу. Цена фиксируется и больше не меняется.</p><time class="mono">≈ 10 мин</time></li>
+    <li class="stp rv"><span class="s-n mono">04</span><h3>Ремонт</h3><p>Видео из бокса в Telegram, старые детали складываем в пакет.</p><time class="mono">от 40 мин</time></li>
+    <li class="stp rv"><span class="s-n mono">05</span><h3>Выдача</h3><p>Короткий тест-драйв с мастером. Оплата картой, наличными или по СБП.</p><time class="mono">≈ 15 мин</time></li>
+  </ol>
+</div></section>
+
+<!-- 07 ЗОНА ОЖИДАНИЯ И ОТЗЫВЫ -->
+<section class="sec wait-sec" id="reviews"><div class="wrap">
+  <div class="wait">
+    <div class="w-ph rv"><img src="img/waiting.jpg" alt="Зона ожидания с кожаным диваном, кофемашиной и окном в ремонтный бокс" width="1600" height="900" loading="lazy"></div>
+    <div class="w-txt rv">
+      <div class="n">07 / ЗОНА ОЖИДАНИЯ</div>
+      <h2>Пока ждёте&nbsp;—<br>кофе и вид<br>на <span class="r">бокс</span></h2>
+      <ul class="amen">
+        <li><svg width="22" height="22"><use href="#i-coffee"/></svg><div><b>Кофе и чай бесплатно</b><span>зерновая кофемашина</span></div></li>
+        <li><svg width="22" height="22"><use href="#i-wifi"/></svg><div><b>Быстрый Wi-Fi</b><span>можно поработать</span></div></li>
+        <li><svg width="22" height="22"><use href="#i-eye"/></svg><div><b>Окно в бокс</b><span>видно вашу машину</span></div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rev-head rv">
+    <h2 class="h2s">Отзывы</h2>
+    <div class="rating"><b>4.9</b><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="mono">НА ЯНДЕКС КАРТАХ</span></div>
+  </div>
+  <div class="revs">
+    <article class="rev rv">
+      <div class="r-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">18.11.2026</time></div>
+      <p>Приехал со стуком в подвеске. Смету прислали в Telegram, старые стойки отдали в пакете. Итог в чеке совпал с суммой из сметы до рубля.</p>
+      <div class="r-who"><b>Андрей В.</b><span class="mono">KIA RIO · ПОДВЕСКА</span></div>
+    </article>
+    <article class="rev rv">
+      <div class="r-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">06.11.2026</time></div>
+      <p>Делала антикор перед зимой. Скинули видео, как мыли и сушили днище, а потом фото до и после. Пока ждала, выпила два капучино и поработала.</p>
+      <div class="r-who"><b>Марина С.</b><span class="mono">TOYOTA RAV4 · АНТИКОР</span></div>
+    </article>
+    <article class="rev rv">
+      <div class="r-top"><span class="stars" aria-label="5 звёзд из 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><time class="mono">27.10.2026</time></div>
+      <p>Горел чек двигателя, в двух сервисах не нашли причину. Здесь за полчаса нашли окисленный разъём датчика и объяснили на пальцах, что случилось.</p>
+      <div class="r-who"><b>Павел Т.</b><span class="mono">VW POLO · ДИАГНОСТИКА</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- 08 ЗАПИСЬ И КОНТАКТЫ -->
+<section class="sec contacts-sec" id="contacts"><div class="wrap">
+  <div class="sh rv"><div><div class="n">08 / КОНТАКТЫ</div><h2>Приезжайте<br>в бокс</h2></div><p>Запишитесь онлайн или позвоните — подберём время, когда бокс свободен.</p></div>
+  <div class="contacts">
+    <div class="cinfo rv">
+      <div class="c-row"><span class="c-ic"><svg width="20" height="20"><use href="#i-pin"/></svg></span><div><small class="mono">АДРЕС</small><b>Нижний Новгород (вымышленный адрес)</b></div></div>
+      <div class="c-row"><span class="c-ic"><svg width="20" height="20"><use href="#i-clock"/></svg></span><div><small class="mono">ЧАСЫ РАБОТЫ</small><b>Ежедневно 8:00–21:00</b></div></div>
+      <div class="c-row"><span class="c-ic"><svg width="20" height="20"><use href="#i-phone"/></svg></span><div><small class="mono">ТЕЛЕФОН</small><b><a href="tel:+78310000000">+7 (831) 000-00-00</a></b></div></div>
+      <div class="soc"><a href="#contacts"><svg width="18" height="18"><use href="#i-send"/></svg>Telegram</a><a href="#contacts"><svg width="18" height="18"><use href="#i-chat"/></svg>WhatsApp</a><a href="#contacts"><svg width="18" height="18"><use href="#i-users"/></svg>ВКонтакте</a></div>
+      <a class="btn btn-r" href="#est">Рассчитать смету и записаться</a>
+    </div>
+    <div class="map rv" role="img" aria-label="Схема проезда к автосервису">
+      <svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="640" height="420" fill="#141619"/>
+        <path d="M-20 300C120 270 200 340 330 320s200-80 330-60v180H-20z" fill="#1A1D21"/>
+        <g fill="#1E2125" stroke="#262A2F">
+          <rect x="30" y="30" width="130" height="90"/><rect x="180" y="30" width="160" height="90"/><rect x="360" y="30" width="110" height="90"/><rect x="490" y="30" width="130" height="90"/>
+          <rect x="30" y="140" width="90" height="120"/><rect x="140" y="140" width="200" height="50"/><rect x="140" y="210" width="90" height="70"/><rect x="490" y="140" width="130" height="110"/>
+          <rect x="250" y="210" width="90" height="70"/>
+        </g>
+        <g stroke="#2C3036" stroke-width="12" fill="none"><path d="M0 130H640"/><path d="M170 0V300"/><path d="M350 0V300"/><path d="M480 0V290"/></g>
+        <path d="M0 130H350V200H480" stroke="#E3262F" stroke-width="3" fill="none" stroke-dasharray="8 8" opacity=".8"/>
+        <rect x="360" y="140" width="110" height="120" fill="#2B1B1D" stroke="#E3262F" stroke-width="1.5"/>
+      </svg>
+      <div class="pin"><span class="pulse"></span><span class="pin-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span></div>
+      <div class="map-tag"><b>Мастер Бокс</b><span class="mono">ВЪЕЗД В БОКСЫ СО ДВОРА</span></div>
+    </div>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="f-top">
+    <a class="logo" href="#top"><span class="m"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span><span><b>Мастер Бокс</b><small>АВТОСЕРВИС · НН</small></span></a>
+    <nav class="f-nav" aria-label="Разделы сайта"><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#masters">Мастера</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+  </div>
+  <div class="f-bot"><span>© 2026 Мастер Бокс. Учебный проект для портфолио.</span><a href="#top">Наверх</a></div>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
